@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">RupeeLedger</string>
+    <string name="nav_records">Records</string>
+    <string name="nav_analysis">Analysis</string>
+    <string name="nav_budgets">Budgets</string>
+    <string name="nav_accounts">Accounts</string>
+    <string name="nav_manage">Manage</string>
+    <string name="action_add_transaction">Add Transaction</string>
+    <string name="action_display_options">Display Options</string>
+    <string name="action_prev_period">Previous Period</string>
+    <string name="action_next_period">Next Period</string>
+    <string name="label_expense">Expense</string>
+    <string name="label_income">Income</string>
+    <string name="label_savings_plus">Savings (+)</string>
+    <string name="label_spendable_balance">Spendable</string>
+    <string name="label_due_this_month">Due This Month</string>
+    <string name="label_log_now">Log Now</string>
+    <string name="label_paid">Paid</string>
+    <string name="label_pending">Pending</string>
+    <string name="label_load_sample_data">Load Sample Data</string>
+    <string name="label_clear_all_data">Clear All Data</string>
+    <string name="label_export_json">Export JSON Backup</string>
+    <string name="label_import_json">Import JSON Backup</string>
+    <string name="label_export_csv">Export CSV</string>
+</resources>

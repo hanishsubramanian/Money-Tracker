@@ -1,0 +1,6 @@
+{
+  "name": "RupeeLedger",
+  "description": "Offline-first personal finance, expense, income, savings, and recurring bills tracker in INR.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
